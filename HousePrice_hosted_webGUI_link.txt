@@ -1,0 +1,6 @@
+Name: Adeyanju Ifeoluwa
+Matric Number: 22CD032107
+Machine Learning Algorithm Used: Random Forest Regressor
+Model Persistence Method Used: Pickle
+Live URL: https://housepriceprojectadeyanjuifeoluwa22cd032107-mqy327hjhkcz45xahy.streamlit.app/
+GitHub Repository Link: https://github.com/ife-aj/HousePrice_Project_AdeyanjuIfeoluwa_22CD032107
